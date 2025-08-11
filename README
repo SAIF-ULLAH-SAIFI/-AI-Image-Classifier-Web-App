@@ -1,27 +1,27 @@
- # AI Image Classifier (MobileNet + Flask)
+ AI Image Classifier (MobileNet + Flask)
 
-A web-based AI image classification app that uses **MobileNet** (a pre-trained deep learning model) to predict objects in images along with a confidence score.
-
-
-
-## Features
-- **Image Upload** → Upload any image from your device.
-- **AI Prediction** → Uses MobileNet to detect the object in the image.
-- **Confidence Score** → Displays prediction accuracy percentage.
-- **Responsive Design** → Works well on mobile, tablet, and desktop.
-- **No Training Required** → Uses a pre-trained MobileNet model.
+A web-based AI image classification app that uses MobileNet (a pre-trained deep learning model) to predict objects in images along with a confidence score.
 
 
 
-##  Tech Stack
-- **Python** – Backend programming language  
-- **Flask** – Web framework  
-- **TensorFlow/Keras** – AI model and prediction  
-- **MobileNet** – Pre-trained image classification model  
-- **TailwindCSS** – Modern responsive UI  
+Features
+- Image Upload → Upload any image from your device.
+- --AI Prediction-- → Uses MobileNet to detect the object in the image.
+- --Confidence Score-- → Displays prediction accuracy percentage.
+- --Responsive Design-- → Works well on mobile, tablet, and desktop.
+- --No Training Required-- → Uses a pre-trained MobileNet model.
 
 
-##  Project Structure
+
+  Tech Stack
+- --Python-- – Backend programming language  
+- --Flask-- – Web framework  
+- --TensorFlow/Keras-- – AI model and prediction  
+- --MobileNet-- – Pre-trained image classification model  
+- --TailwindCSS-- – Modern responsive UI  
+
+
+  Project Structure
 
 
 ai\_image\_classification/
@@ -33,30 +33,30 @@ ai\_image\_classification/
 │── requirements.txt
 
 
-##  Installation & Setup
+  Installation & Setup
 
-1 **Clone the Repository**
+1 --Clone the Repository--
 
 git clone https://github.com/your-username/ai_image_classification.git
 cd ai_image_classification
 
 
-2 Create Virtual Environment**
+2 Create Virtual Environment--
 
 
 python -m venv venv
-venv\Scripts\activate     # Windows
+venv\Scripts\activate      Windows
 
-source venv/bin/activate  # Mac/Linux
+source venv/bin/activate   Mac/Linux
 
 
-3️ **Install Dependencies**
+3️ --Install Dependencies--
 
 
 pip install -r requirements.txt
 
 
-4**Run the App**
+4--Run the App--
 
 
 python app.py
@@ -66,7 +66,7 @@ Then open [http://127.0.0.1:5000](http://127.0.0.1:5000) in your browser.
 
 
 
-## Deployment (Render Example)
+ Deployment (Render Example)
 
 1. Push this project to GitHub.
 2. Add a `Procfile` with:
@@ -79,8 +79,9 @@ web: gunicorn app:app
 
 
 
-##  License
+  License
 
 This project is licensed under the MIT License.
 
  
+
