@@ -1,0 +1,86 @@
+ # AI Image Classifier (MobileNet + Flask)
+
+A web-based AI image classification app that uses **MobileNet** (a pre-trained deep learning model) to predict objects in images along with a confidence score.
+
+
+
+## Features
+- **Image Upload** → Upload any image from your device.
+- **AI Prediction** → Uses MobileNet to detect the object in the image.
+- **Confidence Score** → Displays prediction accuracy percentage.
+- **Responsive Design** → Works well on mobile, tablet, and desktop.
+- **No Training Required** → Uses a pre-trained MobileNet model.
+
+
+
+##  Tech Stack
+- **Python** – Backend programming language  
+- **Flask** – Web framework  
+- **TensorFlow/Keras** – AI model and prediction  
+- **MobileNet** – Pre-trained image classification model  
+- **TailwindCSS** – Modern responsive UI  
+
+
+##  Project Structure
+
+
+ai\_image\_classification/
+│── app.py
+│── templates/
+│   └── index.html
+│── static/
+│   └── uploads/ (uploaded images)
+│── requirements.txt
+
+
+##  Installation & Setup
+
+1 **Clone the Repository**
+
+git clone https://github.com/your-username/ai_image_classification.git
+cd ai_image_classification
+
+
+2 Create Virtual Environment**
+
+
+python -m venv venv
+venv\Scripts\activate     # Windows
+
+source venv/bin/activate  # Mac/Linux
+
+
+3️ **Install Dependencies**
+
+
+pip install -r requirements.txt
+
+
+4**Run the App**
+
+
+python app.py
+
+
+Then open [http://127.0.0.1:5000](http://127.0.0.1:5000) in your browser.
+
+
+
+## Deployment (Render Example)
+
+1. Push this project to GitHub.
+2. Add a `Procfile` with:
+
+
+web: gunicorn app:app
+
+
+3. Deploy on [Render](https://render.com) or [Railway](https://railway.app).
+
+
+
+##  License
+
+This project is licensed under the MIT License.
+
+ 

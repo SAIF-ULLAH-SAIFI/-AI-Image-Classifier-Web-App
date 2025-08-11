@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Image Classification</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+    <div class="bg-white shadow-lg rounded-2xl p-8 max-w-lg w-full text-center">
+        <h1 class="text-3xl font-bold text-blue-600 mb-4">AI Image Classifier</h1>
+        <p class="text-gray-600 mb-6">Upload an image to classify using MobileNet.</p>
+
+        <form method="POST" enctype="multipart/form-data" class="space-y-4">
+            <input type="file" name="image" required 
+                class="block w-full text-sm text-gray-700 border border-gray-300 rounded-lg cursor-pointer focus:outline-none">
+            <button type="submit" 
+                class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg shadow-md">Classify</button>
+        </form>
+
+        {% if img_path %}
+        <div class="mt-6">
+            <img src="{{ img_path }}" alt="Uploaded Image" class="rounded-lg mx-auto shadow-md w-64 h-64 object-cover">
+            <p class="mt-4 text-lg font-semibold text-green-600">{{ prediction }}</p>
+        </div>
+        {% endif %}
+    </div>
+
+</body>
+</html>
